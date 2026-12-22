@@ -41,8 +41,10 @@ Once running, open your browser and visit: **`http://127.0.0.1:5000`**
 ---
 
 ## 📸 UI Preview
-![App Screenshot](screenshots/home-page.png)
+![App Screenshot](screenshots/SS_1.jpg.png)
 *(Update the file path above to match your screenshot's filename)*
+
+(screenshots/SS_2.jpg.png)
 
 ---
 
@@ -58,11 +60,3 @@ git branch -M main
 git remote add origin https://github.com/<username>/<reponame>.git
 git push -u origin main
 ```
-
-
-
-## App Preview
-![To-Do App Screenshot]
-(screenshots/SS_1.png)
-
-(screenshots/SS_2.png)
