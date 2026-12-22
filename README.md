@@ -34,9 +34,25 @@ pip install Flask
 Start the local Flask development server:
 
 ```bash
+docker run -d -p 27017:27017 --name local-mongo mongo:latest
+
 python app.py
+
 ```
 Once running, open your browser and visit: **`http://127.0.0.1:5000`**
+
+For Chrome/Edge Brower, visit **`http://192.168.1.12:5000`**
+
+
+### 4. To Stop the Application
+Stop the Application
+
+```bash
+docker stop local-mongo
+
+Ctrl + C
+
+```
 
 ---
 
