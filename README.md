@@ -75,3 +75,9 @@ git branch -M main
 git remote add origin https://github.com/<username>/<reponame>.git
 git push -u origin main
 ```
+
+## To Deactivate Virtual Environment
+
+```bash
+deactivate
+```
