@@ -44,7 +44,7 @@ Once running, open your browser and visit: **`http://127.0.0.1:5000`**
 ![App Screenshot](screenshots/SS_1.jpg.png)
 *(Update the file path above to match your screenshot's filename)*
 
-(screenshots/SS_2.jpg.png)
+![App Screenshot](screenshots/SS_2.jpg.png)
 
 ---
 
