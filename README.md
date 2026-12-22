@@ -42,7 +42,6 @@ Once running, open your browser and visit: **`http://127.0.0.1:5000`**
 
 ## 📸 UI Preview
 ![App Screenshot](screenshots/SS_1.jpg.png)
-*(Update the file path above to match your screenshot's filename)*
 
 ![App Screenshot](screenshots/SS_2.jpg.png)
 
